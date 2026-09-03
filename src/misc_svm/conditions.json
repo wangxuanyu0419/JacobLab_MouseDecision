@@ -1,0 +1,2208 @@
+{
+ "ctx":{
+  "_comment":"context cue information, all correct trials",
+  "sel":[
+      "{'ctc':'wn', 'te':'correct'}",
+      "{'ctc':'lpn', 'te':'correct'}",
+      "{'ctc':'hpn', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,1.0],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "ctx_siaucctx600_rightish":{
+  "_comment":"context cue information, correct trials, lower 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='wn') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'ctc':'wn', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='lpn') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'ctc':'lpn', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='hpn') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'ctc':'hpn', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information lower 40\\% siaucctx600 (rightish)",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,0.75],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "ctx_siaucctx600_leftish":{
+  "_comment":"context cue information, correct trials, upper 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='wn') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'ctc':'wn', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='lpn') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'ctc':'lpn', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='hpn') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'ctc':'hpn', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information upper 40\\% siaucctx600 (leftish)",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,0.75],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "ctx_plctx600_calm":{
+  "_comment":"context cue information, correct trials, lower 40 \\% of plctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='wn') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'ctc':'wn', 'te':'correct'})['plctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='lpn') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'ctc':'lpn', 'te':'correct'})['plctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='hpn') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'ctc':'hpn', 'te':'correct'})['plctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information lower 40\\% plctx600 (calm)",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,0.75],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "ctx_plctx600_active":{
+  "_comment":"context cue information, correct trials, upper 40 \\% of plctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='wn') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'ctc':'wn', 'te':'correct'})['plctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='lpn') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'ctc':'lpn', 'te':'correct'})['plctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['ctc']=='hpn') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'ctc':'hpn', 'te':'correct'})['plctx600'], 0.6))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information upper 40\\% plctx600 (active)",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,0.75],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "ctx_cw":{
+  "_comment":"context cue information, correct and wrong trials",
+  "sel":[
+      "{'trial':(ds['ctc']=='wn') & (np.in1d(ds['te'],['correct','wrong']))}",
+      "{'trial':(ds['ctc']=='lpn') & (np.in1d(ds['te'],['correct','wrong']))}",
+      "{'trial':(ds['ctc']=='hpn') & (np.in1d(ds['te'],['correct','wrong']))}"
+  ],
+  "prob":[
+      "replace_left_with_right_prob((dsview['te']=='correct'),(dsview['te']=='wrong'))",
+      "replace_left_with_right_prob((dsview['te']=='correct'),(dsview['te']=='wrong'))",
+      "replace_left_with_right_prob((dsview['te']=='correct'),(dsview['te']=='wrong'))"
+  ],
+  "firstpass":"mix",
+  "subgroup":"None",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information (correct and wrong)",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,0.75],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "ctx_ctcsig":{
+  "_comment":"context cue information, correct trials, context-cue selective cells (om2, 1way, 25 ms p < 0.01)",
+  "sel":[
+      "{'ctc':'wn' , 'te':'correct'}",
+      "{'ctc':'lpn', 'te':'correct'}",
+      "{'ctc':'hpn', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"ctc_sig",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information (ctcsig ctx 0,600)",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,0.75],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "ctx_inssig1":{
+  "_comment":"context cue information, correct trials, instruction selective cells (om2, 1way, 25 ms p < 0.01, computed separately for prepare and defer trials (logical union))",
+  "sel":[
+      "{'ctc':'wn' , 'te':'correct'}", 
+      "{'ctc':'lpn', 'te':'correct'}",
+      "{'ctc':'hpn', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"np.union1d(insprep_sig, insdefr_sig)",
+  "cnds":["wn","lpn","hpn"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"context cue information (inssig ins 0,200)",
+  "clim_ovr":[0.33,0.7],
+  "ylim_ovr":[0.3,0.75],
+  "ylim_ovo":[0.4,1.0]
+ },
+
+ "lr":{
+  "_comment":"left vs right, all contexts, correct trials",
+  "sel":[
+      "{'ins':'left', 'te':'correct'}",
+      "{'ins':'right', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["left","right"],
+  "suptitle":"left vs right",
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "lrp":{
+  "_comment":"left vs right, prepare trials, correct trials",
+  "sel":[
+      "{'cnd':'lp', 'te':'correct'}",
+      "{'cnd':'rp', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","rp"],
+  "suptitle":"left vs right (prepare)",
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "lrp_cw":{
+  "_comment":"left vs right, prepare trials, correct and wrong trials",
+  "sel":[
+      "{'cnd':'lp'}",
+      "{'cnd':'rp'}"
+  ],
+  "prob":[
+      "replace_left_with_right_prob((dsview['te']=='correct'),(dsview['te']=='wrong'))",
+      "replace_left_with_right_prob((dsview['te']=='correct'),(dsview['te']=='wrong'))"
+  ],
+  "firstpass":"mix",
+  "subgroup":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, corrwrong)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "lrp_inssig1p":{
+  "_comment":"left vs right, prepare trials, correct trials, instruction-selective cells (om2, 1way, 25ms p < 0.01, separately on prepare trials)",
+  "sel":[
+      "{'cnd':'lp', 'te':'correct'}",
+      "{'cnd':'rp', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"insprep_sig",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, inssigprep ins 0,200)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_inssig1p_exbl":{
+  "_comment":"left vs right, prepare trials, correct trials, instruction-selective cells (om2, 1way, 25ms p < 0.01, separately on prepare trials)",
+  "sel":[
+      "{'cnd':'lp', 'te':'correct'}",
+      "{'cnd':'rp', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"np.setdiff1d(insprep_sig, bl_predictive)",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, inssigprep ins 0,200, exclude prophetic)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_inssig2":{
+  "_comment":"left vs right, prepare trials, correct trials, instruction-selective cells (om2, 2way, 25ms p < 0.01)",
+  "sel":[
+      "{'cnd':'lp', 'te':'correct'}",
+      "{'cnd':'rp', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"inssig",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, inssig ins 0,200)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_ctcsig":{
+  "_comment":"left vs right, prepare trials, correct trials, context-cue cells (om2, 1way, 25ms p < 0.01)",
+  "sel":[
+      "{'cnd':'lp', 'te':'correct'}",
+      "{'cnd':'rp', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"ctc_sig",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, ctcsig 0,600)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_siaucctx600_leftish":{
+  "_comment":"left vs right, prepare trials, correct trials, upper 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='lp') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'lp', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rp') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'rp', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ]  
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, upper 40\\% siaucctx600, leftish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_siaucctx600_rightish":{
+  "_comment":"left vs right, prepare trials, correct trials, lower 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='lp') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'lp', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rp') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'rp', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ]  
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, lower 40\\% siaucctx600, rightish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd":{
+  "_comment":"left vs right, defer trials, correct trials",
+  "sel":[
+      "{'cnd':'ld', 'te':'correct'}",
+      "{'cnd':'rd', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (defer)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_cw":{
+  "_comment":"left vs right, defer trials, correct wrong trials",
+  "sel":[
+      "{'cnd':'ld'}",
+      "{'cnd':'rd'}"
+  ],
+  "prob":[
+      "replace_left_with_right_prob((dsview['te']=='correct'),(dsview['te']=='wrong'))",
+      "replace_left_with_right_prob((dsview['te']=='correct'),(dsview['te']=='wrong'))"
+  ],
+  "firstpass":"mix",
+  "subgroup":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (defer, corrwrong)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_inssig1d":{
+  "_comment":"left vs right, defer trials, correct trials, instruction-selective cells (om2, 1way, 25ms p < 0.01, separately on defer trials)",
+  "sel":[
+      "{'cnd':'ld', 'te':'correct'}",
+      "{'cnd':'rd', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"insdefr_sig",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (defer, inssigdefr ins 0,200)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_inssig2":{
+  "_comment":"left vs right, defer trials, correct trials, instruction-selective cells (om2, 2way, 25ms p < 0.01)",
+  "sel":[
+      "{'cnd':'ld', 'te':'correct'}",
+      "{'cnd':'rd', 'te':'correct'}"
+  ],
+  "subgroup":"inssig",
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (defer, inssig ins 0,200)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_ctcsig":{
+  "_comment":"left vs right, defer trials, correct trials, context-cue cells (om2, 1way, 25ms p < 0.01)",
+  "sel":[
+      "{'cnd':'ld', 'te':'correct'}",
+      "{'cnd':'rd', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"ctc_sig",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (defer, ctcsig 0,600)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_prevright":{
+  "_comment":"left vs right defer trials, previous trial's movement right, all cells",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (defer; trl-1\\=right; all cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_prevleft":{
+  "_comment":"left vs right defer trials, previous trial's movement left, all cells",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (defer; trl-1\\=left; all cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_inssig1d_prevright":{
+  "_comment":"left vs right defer trials, previous trial's movement right, 1way instruction selective defer",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insdefr_sig",
+  "suptitle":"left vs right (defer; trl-1\\=right, instruction-selective cells (defer))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_inssig1d_prevleft":{
+  "_comment":"left vs right defer trials, previous trial's movement left, 1way instruction selective defer",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insdefr_sig",
+  "suptitle":"left vs right (defer; trl-1\\=left, instruction-selective cells (defer))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_inssig1p_prevright":{
+  "_comment":"left vs right defer trials, previous trial's movement right, 1way instruction selective prepare",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insprep_sig",
+  "suptitle":"left vs right (defer; trl-1\\=right, instruction-selective cells (prepare))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_inssig1p_prevleft":{
+  "_comment":"left vs right defer trials, previous trial's movement left, 1way instruction selective prepare",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insprep_sig",
+  "suptitle":"left vs right (defer; trl-1\\=left, instruction-selective cells (prepare))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_ctcsig_prevright":{
+  "_comment":"left vs right defer trials, previous trial's movement right, context-cue cells (om2, 1way, 25ms p < 0.01)",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"ctc_sig",
+  "suptitle":"left vs right (defer; trl-1\\=right; context-selective cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_ctcsig_prevleft":{
+  "_comment":"left vs right defer trials, previous trial's movement left, context-cue cells (om2, 1way, 25ms p < 0.01)",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='ld') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rd') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"ctc_sig",
+  "suptitle":"left vs right (defer; trl-1\\=left; context-selective cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_prevright":{
+  "_comment":"left vs right prepare trials, previous trial's movement right, all cells",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (prepare; trl-1\\=right; all cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_prevleft":{
+  "_comment":"left vs right prepare trials, previous trial's movement left, all cells",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (prepare; trl-1\\=left; all cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_inssig1p_prevright":{
+  "_comment":"left vs right prepare trials, previous trial's movement right, 1way instruction selective prepare",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insprep_sig",
+  "suptitle":"left vs right (prepare; trl-1\\=right, instruction-selective cells (prepare))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_inssig1p_prevleft":{
+  "_comment":"left vs right prepare trials, previous trial's movement left, 1way instruction selective prepare",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insprep_sig",
+  "suptitle":"left vs right (prepare; trl-1\\=left, instruction-selective cells (prepare))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_inssig1d_prevright":{
+  "_comment":"left vs right prepare trials, previous trial's movement right, 1way instruction selective defer",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insdefr_sig",
+  "suptitle":"left vs right (prepare; trl-1\\=right, instruction-selective cells (defer))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_inssig1d_prevleft":{
+  "_comment":"left vs right prepare trials, previous trial's movement left, 1way instruction selective defer",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insdefr_sig",
+  "suptitle":"left vs right (prepare; trl-1\\=left, instruction-selective cells (defer))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_ctcsig_prevright":{
+  "_comment":"left vs right prepare trials, previous trial's movement right, context-cue cells (om2, 1way, 25ms p < 0.01)",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"ctc_sig",
+  "suptitle":"left vs right (prepare; trl-1\\=right; context-selective cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrp_ctcsig_prevleft":{
+  "_comment":"left vs right prepare trials, previous trial's movement left, context-cue cells (om2, 1way, 25ms p < 0.01)",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='lp') & (ds['te']=='correct')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left') & (ds['cnd']=='rp') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["lp","rp"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"ctc_sig",
+  "suptitle":"left vs right (prepare; trl-1\\=left; context-selective cells)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "prevlr_inssig1p":{
+  "_comment":"previous trial's movement (lvr), 1way instruction selective prepare",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["l","r"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insprep_sig",
+  "suptitle":"previous left vs previous right (instruction selective (in prepare trials))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.7]
+ },
+
+ "prevlr":{
+  "_comment":"previous trial's movement (lvr), all cells",
+  "sel":[
+      "{'trial':(np.append('none',ds['moved'][:-1])=='left')}",
+      "{'trial':(np.append('none',ds['moved'][:-1])=='right')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["l","r"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"previous left vs previous right (instruction selective (in prepare trials))",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.7]
+ },
+
+ "lrp_plctx600_calm":{
+  "_comment":"instruction information, correct trials (prepare), lower 40 \\% of plctx600 (calm)",
+  "sel":[
+      ["{'trial':",
+          "(ds['cnd']=='lp') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'lp','te':'correct'})['plctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['cnd']=='rp') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'rp','te':'correct'})['plctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["left", "right"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (prepare) lower 40 \\% plctx600 (calm)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "lrp_plctx600_active":{
+  "_comment":"instruction information, correct trials (prepare), upper 40 \\% of plctx600 (active)",
+  "sel":[
+      ["{'trial':",
+          "(ds['cnd']=='lp') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'lp','te':'correct'})['plctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['cnd']=='rp') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'rp','te':'correct'})['plctx600'], 0.6))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["left", "right"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (prepare) upper 40 \\% plctx600 (active)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "lrd_plctx600_calm":{
+  "_comment":"instruction information, correct trials (defer), lower 40 \\% of plctx600 (calm)",
+  "sel":[
+      ["{'trial':",
+          "(ds['cnd']=='ld') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'ld','te':'correct'})['plctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['cnd']=='rd') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'rd','te':'correct'})['plctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["left", "right"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (defer) lower 40 \\% plctx600 (calm)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "lrd_plctx600_active":{
+  "_comment":"instruction information, correct trials (defer), upper 40 \\% of plctx600 (active)",
+  "sel":[
+      ["{'trial':",
+          "(ds['cnd']=='ld') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'ld','te':'correct'})['plctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['cnd']=='rd') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'rd','te':'correct'})['plctx600'], 0.6))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["left", "right"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"None",
+  "suptitle":"left vs right (defer) upper 40 \\% plctx600 (active)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "lrd_siaucctx600_leftish":{
+  "_comment":"left vs right, defer trials, correct trials, upper 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='ld') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'ld', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rd') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'rd', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ]  
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (defer, upper 40\\% siaucctx600, leftish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lrd_siaucctx600_rightish":{
+  "_comment":"left vs right, defer trials, correct trials, lower 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='ld') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'ld', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rd') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'rd', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["ld","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prepare, lower 40\\% siaucctx600, rightish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "lr_lc_rw_strat":{
+  "_comment":"left (correct) vs right (wrong) (stratified)",
+  "sel":[
+      "{'te':'correct', 'ins': 'left'}",
+      "{'te':'wrong', 'ins': 'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left correct","right wrong"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left correct vs right wrong (stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "lr_lw_rc_strat":{
+  "_comment":"left (wrong) vs right (correct) (stratified)",
+  "sel":[
+      "{'te':'wrong', 'ins': 'left'}",
+      "{'te':'correct', 'ins': 'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left wrong","right correct"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left wrong vs right correct (stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "lrp_lc_rw_strat":{
+  "_comment":"left prepare (correct) vs right prepare (wrong) (stratified)",
+  "sel":[
+      "{'te':'correct', 'ins': 'left', 'ctx': 'prepare'}",
+      "{'te':'wrong', 'ins': 'right', 'ctx': 'prepare'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left prepare correct","right prepare wrong"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left prepare correct vs right prepare wrong (stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.8]
+ },
+
+ "lrp_lw_rc_strat":{
+  "_comment":"left prepare (wrong) vs right prepare (correct) (stratified)",
+  "sel":[
+      "{'te':'wrong', 'ins': 'left', 'ctx':'prepare'}",
+      "{'te':'correct', 'ins': 'right', 'ctx':'prepare'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left prepare wrong","right prepare correct"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left prepare wrong vs right prepare correct (stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "lrd_lc_rw_strat":{
+  "_comment":"left defer (correct) vs right defer (wrong) (stratified)",
+  "sel":[
+      "{'te':'correct', 'ins': 'left', 'ctx': 'defer'}",
+      "{'te':'wrong', 'ins': 'right', 'ctx': 'defer'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left defer correct","right defer wrong"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left defer correct vs right defer wrong (stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.8]
+ },
+
+ "lrd_lw_rc_strat":{
+  "_comment":"left defer (wrong) vs right defer (correct) (stratified)",
+  "sel":[
+      "{'te':'wrong', 'ins': 'left', 'ctx':'defer'}",
+      "{'te':'correct', 'ins': 'right', 'ctx':'defer'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left defer wrong","right defer correct"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left defer wrong vs right defer correct (stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "prevlr_prepare_inssig1p":{
+  "_comment":"previous trial's movement (lvr), current trial prepare, 1way instruction selective prepare",
+  "sel":[
+      "{'trial': (np.append('none', ds['moved'][:-1])=='left') & (ds['ctx'] == 'prepare')  & (ds['te']=='correct')}",
+      "{'trial': (np.append('none', ds['moved'][:-1])=='right') & (ds['ctx'] == 'prepare') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["l","r"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insprep_sig",
+  "suptitle":"previous left vs previous right (curr prepare)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.7]
+ },
+
+ "prevlr_defer_inssig1p":{
+  "_comment":"previous trial's movement (lvr), current trial defer, 1way instruction selective prepare",
+  "sel":[
+      "{'trial': (np.append('none', ds['moved'][:-1])=='left') & (ds['ctx'] == 'defer')  & (ds['te']=='correct')}",
+      "{'trial': (np.append('none', ds['moved'][:-1])=='right') & (ds['ctx'] == 'defer') & (ds['te']=='correct')}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "cnds":["l","r"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "subgroup":"insprep_sig",
+  "suptitle":"previous left vs previous right (curr defer)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.7]
+ },
+
+ "pdl":{
+  "_comment":"prepare vs defer, left trials, correct trials",
+  "sel":[
+      "{'cnd':'lp', 'te':'correct'}",
+      "{'cnd':'ld', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","ld"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (left)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.8]
+ },
+
+ "pdl_siaucctx600_leftish":{
+  "_comment":"prepare vs defer, left trials, correct trials, upper 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='lp') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'lp', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='ld') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'ld', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ]  
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","ld"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (left, upper 40\\% siaucctx600, leftish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pdl_siaucctx600_rightish":{
+  "_comment":"prepare vs defer, left trials, correct trials, lower 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='lp') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'lp', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='ld') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'ld', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","ld"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (left, lower 40\\% siaucctx600, rightish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pdl_plctx600_active":{
+  "_comment":"prepare vs defer, left trials, correct trials, upper 40 \\% of plctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='lp') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'lp', 'te':'correct'})['plctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='ld') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'ld', 'te':'correct'})['plctx600'], 0.6))}"
+      ]  
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","ld"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (left, upper 40\\% plctx600, active)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pdl_plctx600_calm":{
+  "_comment":"prepare vs defer, left trials, correct trials, lower 40 \\% of plctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='lp') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'lp', 'te':'correct'})['plctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='ld') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'ld', 'te':'correct'})['plctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","ld"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (left, lower 40\\% plctx600, calm)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pdr":{
+  "_comment":"prepare vs defer, right trials, correct trials",
+  "sel":[
+      "{'cnd':'rp', 'te':'correct'}",
+      "{'cnd':'rd', 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["rp","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (right)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.8]
+ },
+
+ "pdr_siaucctx600_leftish":{
+  "_comment":"prepare vs defer, right trials, correct trials, upper 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rp') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'rp', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rd') & ",
+          "(ds['siaucctx600'] >= np.quantile(ds.sel({'cnd':'rd', 'te':'correct'})['siaucctx600'], 0.6))}"
+      ]  
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["rp","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (right, upper 40\\% siaucctx600, leftish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pdr_siaucctx600_rightish":{
+  "_comment":"prepare vs defer, right trials, correct trials, lower 40 \\% of siaucctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rp') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'rp', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rd') & ",
+          "(ds['siaucctx600'] <= np.quantile(ds.sel({'cnd':'rd', 'te':'correct'})['siaucctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["rp","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (right, lower 40\\% siaucctx600, rightish)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pdr_plctx600_active":{
+  "_comment":"prepare vs defer, right trials, correct trials, upper 40 \\% of plctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rp') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'rp', 'te':'correct'})['plctx600'], 0.6))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rd') & ",
+          "(ds['plctx600'] >= np.quantile(ds.sel({'cnd':'rd', 'te':'correct'})['plctx600'], 0.6))}"
+      ]  
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["rp","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (right, upper 40\\% plctx600, active)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pdr_plctx600_calm":{
+  "_comment":"prepare vs defer, right trials, correct trials, lower 40 \\% of plctx600",
+  "sel":[
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rp') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'rp', 'te':'correct'})['plctx600'], 0.4))}"
+      ],
+      ["{'trial':",
+          "(ds['te']=='correct') & (ds['cnd']=='rd') & ",
+          "(ds['plctx600'] <= np.quantile(ds.sel({'cnd':'rd', 'te':'correct'})['plctx600'], 0.4))}"
+      ]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lp","rd"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (right, lower 40\\% plctx600, calm)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1]
+ },
+
+ "pd":{
+  "_comment":"prepare vs defer, left and right pooled, correct trials",
+  "sel":[
+      "{'ctx':'prepare', 'te':'correct'}",
+      "{'ctx':'defer'  , 'te':'correct'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["prepare","defer"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"prepare vs defer (pooled)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.8]
+ },
+
+ "ce":{
+  "_comment":"correct vs wrong, all trials",
+  "sel":[
+      "{'te':'correct'}",
+      "{'te':'wrong'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_left":{
+  "_comment":"correct vs wrong, left trials",
+  "sel":[
+      "{'te':'correct', 'ins':'left'}",
+      "{'te':'wrong', 'ins':'left'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (left)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_right":{
+  "_comment":"correct vs wrong, right trials",
+  "sel":[
+      "{'te':'correct', 'ins':'right'}",
+      "{'te':'wrong', 'ins':'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (right)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_prep":{
+  "_comment":"correct vs wrong, prepare trials",
+  "sel":[
+      "{'te':'correct','ctx':'prepare'}", 
+      "{'te':'wrong', 'ctx':'prepare'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (prepare)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_defr":{
+  "_comment":"correct vs wrong, defer trials",
+  "sel":[
+      "{'te':'correct','ctx':'defer'}", 
+      "{'te':'wrong', 'ctx':'defer'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (defer)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_prep_right":{
+  "_comment":"correct vs wrong, prepare right trials",
+  "sel":[
+      "{'te':'correct','ctx':'prepare', 'ins': 'right'}", 
+      "{'te':'wrong', 'ctx':'prepare', 'ins': 'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (prepare, right)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_defr_right":{
+  "_comment":"correct vs wrong, defer right trials",
+  "sel":[
+      "{'te':'correct','ctx':'defer', 'ins': 'right'}", 
+      "{'te':'wrong', 'ctx':'defer', 'ins': 'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (defer, right)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_prep_left":{
+  "_comment":"correct vs wrong, prepare left trials",
+  "sel":[
+      "{'te':'correct','ctx':'prepare', 'ins': 'left'}", 
+      "{'te':'wrong', 'ctx':'prepare', 'ins': 'left'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (prepare, left)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_defr_left":{
+  "_comment":"correct vs wrong, defer left trials",
+  "sel":[
+      "{'te':'correct','ctx':'defer', 'ins': 'left'}", 
+      "{'te':'wrong', 'ctx':'defer', 'ins': 'left'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (defer, left)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_strat":{
+  "_comment":"correct vs wrong, all trials (stratified)",
+  "sel":[
+      "{'te':'correct'}",
+      "{'te':'wrong'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_left_strat":{
+  "_comment":"correct vs wrong, left trials (stratified)",
+  "sel":[
+      "{'te':'correct', 'ins':'left'}",
+      "{'te':'wrong', 'ins':'left'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (left)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_right_strat":{
+  "_comment":"correct vs wrong, right trials (stratified)",
+  "sel":[
+      "{'te':'correct', 'ins':'right'}",
+      "{'te':'wrong', 'ins':'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (right)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_prep_strat":{
+  "_comment":"correct vs wrong, prepare trials (stratified)",
+  "sel":[
+      "{'te':'correct','ctx':'prepare'}", 
+      "{'te':'wrong', 'ctx':'prepare'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (prepare)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_defr_strat":{
+  "_comment":"correct vs wrong, defer trials (stratified)",
+  "sel":[
+      "{'te':'correct','ctx':'defer'}", 
+      "{'te':'wrong', 'ctx':'defer'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (defer)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_prep_right_strat":{
+  "_comment":"correct vs wrong, prepare right trials (stratified)",
+  "sel":[
+      "{'te':'correct','ctx':'prepare', 'ins': 'right'}", 
+      "{'te':'wrong', 'ctx':'prepare', 'ins': 'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (prepare, right)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+
+ "ce_defr_right_strat":{
+  "_comment":"correct vs wrong, defer right trials (stratified)",
+  "sel":[
+      "{'te':'correct','ctx':'defer', 'ins': 'right'}", 
+      "{'te':'wrong', 'ctx':'defer', 'ins': 'right'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (defer, right)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_prep_left_strat":{
+  "_comment":"correct vs wrong, prepare left trials (stratified)",
+  "sel":[
+      "{'te':'correct','ctx':'prepare', 'ins': 'left'}", 
+      "{'te':'wrong', 'ctx':'prepare', 'ins': 'left'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (prepare, left)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "ce_defr_left_strat":{
+  "_comment":"correct vs wrong, defer left trials (stratified)",
+  "sel":[
+      "{'te':'correct','ctx':'defer', 'ins': 'left'}", 
+      "{'te':'wrong', 'ctx':'defer', 'ins': 'left'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["correct","wrong"],
+  "times":"dsview.where((dsview['time'] <= 1200) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"correct vs wrong (defer, left)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "siaucctx600":{
+  "_comment":"Side index AUC context to 600. Lower (rightish) vs upper (leftish) 40 \\%.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['siaucctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['siaucctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['siaucctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['siaucctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['siaucctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['siaucctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['siaucctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['siaucctx600'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['siaucctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['siaucctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['siaucctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['siaucctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['siaucctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['siaucctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['siaucctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['siaucctx600'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"side index AUC ctx to 600 (leftish vs rightish)",
+  "clim_ovr":[0.5,0.7],
+  "ylim_ovr":[0.45,0.75]
+ },
+
+ "siaucctx600_prepleft":{
+  "_comment":"Side index AUC context to 600. Lower (rightish) vs upper (leftish) 40 \\%. Prepare left trials.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['siaucctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['siaucctx600'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['siaucctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['siaucctx600'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"side index AUC ctx to 600 (leftish vs rightish), prepare left trials",
+  "clim_ovr":[0.5,0.7],
+  "ylim_ovr":[0.45,0.75]
+ },
+
+ "siaucctx600_prepright":{
+  "_comment":"Side index AUC context to 600. Lower (rightish) vs upper (leftish) 40 \\%. Prepare right trials.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['siaucctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['siaucctx600'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['siaucctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['siaucctx600'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"side index AUC ctx to 600 (leftish vs rightish), prepare right trials",
+  "clim_ovr":[0.5,0.7],
+  "ylim_ovr":[0.45,0.75]
+ },
+
+ "siaucctx600_defer":{
+  "_comment":"Side index AUC context to 600. Lower (rightish) vs upper (leftish) 40 \\%. defer trials.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['ctc']=='wn') & (ds['siaucctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['ctc']=='wn')))['siaucctx600'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['ctc']=='wn') & (ds['siaucctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['ctc']=='wn')))['siaucctx600'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"side index AUC ctx to 600 (leftish vs rightish), defer trials",
+  "clim_ovr":[0.5,0.7],
+  "ylim_ovr":[0.45,0.75]
+ },
+
+ "siaucinsthx":{
+  "_comment":"Side index AUC instruction to threshold crossing. Lower vs upper 40 \\%.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['siaucinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['siaucinsthx'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['siaucinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['siaucinsthx'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['siaucinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['siaucinsthx'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['siaucinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['siaucinsthx'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['siaucinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['siaucinsthx'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['siaucinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['siaucinsthx'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['siaucinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['siaucinsthx'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['siaucinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['siaucinsthx'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"side index AUC ins to thx",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.45,0.75]
+ },
+
+ "plctx600":{
+  "_comment":"Path length context to 600. Lower vs upper 40 \\%.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plctx600'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plctx600'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ctx to 600",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "plctx600_prep":{
+  "_comment":"Path length context to 600 (prepare trials). Lower vs upper 40 \\% (calm vs active).",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plctx600'], 0.4))) ",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plctx600'], 0.6))) ",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ctx to 600 (calm vs active) (prepare)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "plctx600_defr":{
+  "_comment":"Path length context to 600 (defer trials). Lower vs upper 40 \\% (calm vs active).",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plctx600'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plctx600'], 0.4))) ",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plctx600'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plctx600'], 0.6))) ",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ctx to 600 (calm vs active) (defer)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "plctx600_prepleft":{
+  "_comment":"Path length context to 600. Calm vs active 40 \\%. Prepare Left trials.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plctx600'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plctx600'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ctx to 600 (calm/active), prepare left trials",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "plctx600_prepright":{
+  "_comment":"Path length context to 600. Calm vs active 40 \\%. Prepare Right trials.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plctx600'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plctx600'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plctx600'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plctx600'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ctx to 600 (calm/active), prepare right trials",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+
+ "plins200":{
+  "_comment":"Path length instruction to 200. Lower vs upper 40 \\%.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plins200'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plins200'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plins200'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plins200'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plins200'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plins200'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plins200'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plins200'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ins to 200",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "plins200_prep":{
+  "_comment":"Path length instruction to 200 (prepare trials). Lower vs upper 40 \\% (calm vs active).",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plins200'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plins200'], 0.4))) ",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plins200'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plins200'], 0.6))) ",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ins to 200 (calm vs active) (prepare)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "plins200_defr":{
+  "_comment":"Path length instruction to 200 (defer trials). Lower vs upper 40 \\% (calm vs active).",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plins200'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plins200'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plins200'], 0.4))) ",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plins200'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plins200'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plins200'], 0.6))) ",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ins to 200 (calm vs active) (defer)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+
+ "plinsthx":{
+  "_comment":"Path length instruction to threshold crossing. Lower vs upper 40 \\%.",
+  "sel":[
+      ["{'trial':" ,
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plinsthx'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plinsthx'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plinsthx'], 0.4))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plinsthx'] ",
+              "<= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plinsthx'], 0.4)))",
+      "}"],
+      ["{'trial':",
+          "((ds['te']=='correct') & (ds['cnd']=='lp') & (ds['plinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='lp')))['plinsthx'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='ld') & (ds['plinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='ld')))['plinsthx'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rp') & (ds['plinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rp')))['plinsthx'], 0.6))) | ",
+          "((ds['te']=='correct') & (ds['cnd']=='rd') & (ds['plinsthx'] ",
+              ">= np.quantile(ds.sel(trial=((ds['te']=='correct') & (ds['cnd']=='rd')))['plinsthx'], 0.6)))",
+      "}"]
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "firstpass":"None",
+  "subgroup":"None",
+  "cnds":["lower 40\\%", "upper 40\\%"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"path length ins to thx",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,0.9]
+ },
+ "lrd_strat":{
+  "_comment":"left (correct) vs right (correct) (defer)(stratified to lp,ld,rp,rd)",
+  "sel":[
+      "{'te':'correct', 'ins': 'left', 'ctx': 'defer'}",
+      "{'te':'correct', 'ins': 'right', 'ctx': 'defer'}",
+      "{'te':'correct', 'ins': 'left', 'ctx': 'prepare'}",
+      "{'te':'correct', 'ins': 'right', 'ctx': 'prepare'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "strat_subset":"[True,True,False,False]",
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left defer", "right defer"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (defer, stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ },
+ "lrp_strat":{
+  "_comment":"left (correct) vs right (correct) (prepare)(stratified to lp,ld,rp,rd)",
+  "sel":[
+      "{'te':'correct', 'ins': 'left', 'ctx': 'prepare'}",
+      "{'te':'correct', 'ins': 'right', 'ctx': 'prepare'}",
+      "{'te':'correct', 'ins': 'left', 'ctx': 'defer'}",
+      "{'te':'correct', 'ins': 'right', 'ctx': 'defer'}"
+  ],
+  "prob":[
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)",
+      "np.ones(1)"
+  ],
+  "strat_subset":"[True,True,False,False]",
+  "firstpass":"equal_cnd",
+  "subgroup":"None",
+  "cnds":["left prep", "right prep"],
+  "times":"dsview.where((dsview['time'] <= 600) & (dsview['time'] >= -600), drop=True)",
+  "suptitle":"left vs right (prep, stratified)",
+  "clim_ovr":[0.5,0.8],
+  "ylim_ovr":[0.4,1.0]
+ }
+}
+

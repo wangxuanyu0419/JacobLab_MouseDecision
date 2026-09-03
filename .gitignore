@@ -1,0 +1,15 @@
+# Raw data, generated results, caches, and local environments are intentionally excluded.
+data/
+results/
+outputs/
+*.pkl
+*.pickle
+*.zarr/
+*.nc
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+*.swp
