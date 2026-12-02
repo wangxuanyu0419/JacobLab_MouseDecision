@@ -1,0 +1,6 @@
+panel,region,comparison,alpha,t_start_ms,t_end_ms,n_bins,mean_diff_in_cluster
+f,PL,plan vs defer (instruction),0.05,-38.0,387.0,18,0.07643888888888882
+f,PL,plan vs defer (instruction),0.01,-38.0,387.0,18,0.07643888888888882
+g,MD,plan vs defer (instruction),0.05,-38.0,337.0,16,0.06356250000000002
+g,MD,plan vs defer (instruction),0.05,412.0,487.0,4,0.07887500000000008
+g,MD,plan vs defer (instruction),0.01,-38.0,337.0,16,0.06356250000000002

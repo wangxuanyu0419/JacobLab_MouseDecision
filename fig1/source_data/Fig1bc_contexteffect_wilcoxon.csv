@@ -1,0 +1,7 @@
+metric,comparison,wilcoxon_stat,p_value,n
+accuracy,lp_vs_ld,231.0,8.7e-05,53
+accuracy,rp_vs_rd,291.0,0.000171,53
+accuracy,L_vs_R_context_effect,611.0,0.354907,53
+reaction_time_ms,lp_vs_ld,650.0,0.561983,53
+reaction_time_ms,rp_vs_rd,454.5,0.020851,53
+reaction_time_ms,L_vs_R_context_effect,514.5,0.075165,53

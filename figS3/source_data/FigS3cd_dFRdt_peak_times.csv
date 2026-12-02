@@ -1,0 +1,5 @@
+subset,region,n_units,first_peak_0_60_ms,second_peak_60_200_ms,all_prominent_peaks_0_200_ms
+short,PL,563,13.0,110.0,"13, 110"
+short,MD,380,46.0,,46
+long,PL,540,11.0,103.0,"11, 103"
+long,MD,387,43.0,,43

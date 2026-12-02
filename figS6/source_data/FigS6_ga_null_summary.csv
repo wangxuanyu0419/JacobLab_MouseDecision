@@ -1,0 +1,9 @@
+region,group,mean_GA,error,error_type,null_lo,null_hi,null_n_perm,p_one_sided,stars
+PL,SC1,0.615419,0.004181,SEM over 100 pseudo-trial resamples,0.489794,0.51039,1000,0.000999,***
+PL,SC2,0.593031,0.003669,SEM over 100 pseudo-trial resamples,0.488561,0.511141,1000,0.000999,***
+PL,SC3,0.528913,0.003559,SEM over 100 pseudo-trial resamples,0.490474,0.509045,1000,0.000999,***
+PL,other,0.492092,0.015121,SD over 100 random 25-unit subsets,0.493586,0.507702,1000,0.99001,n.s.
+MD,SC1,0.608881,0.00475,SEM over 100 pseudo-trial resamples,0.490619,0.509579,1000,0.000999,***
+MD,SC2,0.463887,0.002955,SEM over 100 pseudo-trial resamples,0.491792,0.508344,1000,1.0,n.s.
+MD,SC3,0.488219,0.003565,SEM over 100 pseudo-trial resamples,0.491793,0.508563,1000,0.998002,n.s.
+MD,other,0.503208,0.014913,SD over 100 random 25-unit subsets,0.493737,0.506365,1000,0.170829,n.s.

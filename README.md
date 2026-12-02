@@ -1,33 +1,19 @@
 # JacobLab_MouseDecision
 
-Curated, reproducible analysis code for the Jacob Lab MouseDecision study.
-
-This repository is intentionally smaller than the working analysis repository. It contains the final analysis entry points needed to reproduce the article-level results, organized by preprocessing and figure-level analyses. Raw neural/behavioral data, generated result files, caches, and machine-specific environments are not included.
-
-## Provenance
-
-The source snapshot was taken from the beta server repository:
-
-`/home/xuanyu/Documents/xuanyu_mousedecision`
-
-The complete beta repository was committed and pushed as commit `69cd7d1` before this curated repository was assembled. The curated files are selected from that committed snapshot and the final result locations under `/home/xuanyu/nas/neon/mousedecision`.
+Analysis and plotting code for the MouseDecision study (prelimbic cortex and mediodorsal thalamus during contextual response planning in mice), together with the numerical values plotted in each figure.
 
 ## Organization
 
-- [`00_preprocessing/`](00_preprocessing/) — shared data preparation and analysis conventions.
-- [`01_figure1_behavior/`](01_figure1_behavior/) — behavioral and submovement summaries.
-- [`02_figure2_neural_dynamics/`](02_figure2_neural_dynamics/) — PCA, cross-temporal decoding, and cross-region neural dynamics.
-- [`03_figure3_PEV/`](03_figure3_PEV/) — population explained-variance analysis.
-- [`04_figure4_dSCA/`](04_figure4_dSCA/) — final sparse component analysis and SVM generalization analysis.
-- [`05_figure5_cross_region/`](05_figure5_cross_region/) — cross-region/Granger-causality analyses.
-- [`src/`](src/) — shared utilities copied from the final beta snapshot.
+- [`fig1/`](fig1/) – task performance and single-unit selectivity (Fig. 1)
+- [`fig2/`](fig2/) – firing rates, dFR/dt, PEV, ZETA latencies and spike Granger causality (Fig. 2)
+- [`fig3/`](fig3/) – SVM decoding, plan/defer hyperplane similarity and cross-epoch generalization (Fig. 3)
+- [`fig4/`](fig4/) – demixed sparse component analysis and decoding from dominant units (Fig. 4)
+- [`figS1/`](figS1/), [`figS3/`](figS3/), [`figS5/`](figS5/), [`figS6/`](figS6/) – supplementary figures
+- [`src/`](src/) – shared modules (spike alignment, session handling, SVM pipeline, ZETA latency, plotting)
+- [`tools/`](tools/) – repository utilities
 
-The figure numbering is the current article-oriented organization inferred from the final analysis outputs; the manuscript figure map should be checked against the submitted article before release.
-
-## Data convention
-
-The original notebooks use machine-specific absolute paths. Before running them, replace those paths with the local data root, keeping the expected directory structure from the original project. Do not commit raw data or generated result files to this public repository.
+Each figure folder contains the analysis/plotting code, an `export_source_data.py` script and a `source_data/` folder with one CSV per panel. [`SourceData.xlsx`](SourceData.xlsx) collects the same tables with one sheet per figure. [`FIGURE_MAP.md`](FIGURE_MAP.md) lists the code and table for every panel.
 
 ## Environment
 
-The dSCA notebook includes the original environment specification in [`04_figure4_dSCA/environment.yml`](04_figure4_dSCA/environment.yml). Other analyses use the shared Python scientific stack plus the project utility modules under [`src/`](src/).
+Python 3 with numpy, scipy, pandas, scikit-learn, statsmodels, matplotlib, zarr and xarray. The dSCA environment is specified in [`fig4/environment.yml`](fig4/environment.yml). The notebooks and scripts use absolute paths of the analysis server; adjust them to the local directory structure before running.

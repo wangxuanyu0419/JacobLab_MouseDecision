@@ -1,0 +1,76 @@
+{
+  "source_result": "/home/xuanyu/nas/neon/mousedecision/dSCA/results.pkl",
+  "regions": {
+    "PL": {
+      "n_components": 3,
+      "alpha": 11.220184543019636,
+      "beta": 0.695,
+      "seed": 2,
+      "n_iter": 5000,
+      "n_units": 629,
+      "component_variance": [
+        374.9485020442966,
+        553.0105067587681,
+        319.47565962656813
+      ],
+      "input_total_variance": 11753.94858347503,
+      "variance_fraction": [
+        0.03189979089847642,
+        0.04704891320830261,
+        0.027180283915459822
+      ]
+    },
+    "MD": {
+      "n_components": 3,
+      "alpha": 8.912509381337456,
+      "beta": 0.695,
+      "seed": 2,
+      "n_iter": 5000,
+      "n_units": 420,
+      "component_variance": [
+        678.4353721844614,
+        647.6074280640601,
+        718.135135259454
+      ],
+      "input_total_variance": 15807.761034856925,
+      "variance_fraction": [
+        0.042917866147424454,
+        0.04096768838016038,
+        0.0454292757637169
+      ]
+    }
+  },
+  "high_loading_subsets": {
+    "PL": {
+      "SC1": {
+        "n": 25,
+        "rule": "top 25 units by absolute loading"
+      },
+      "SC2": {
+        "n": 25,
+        "rule": "top 25 units by absolute loading"
+      },
+      "SC3": {
+        "n": 25,
+        "rule": "top 25 units by absolute loading"
+      }
+    },
+    "MD": {
+      "SC1": {
+        "n": 25,
+        "rule": "top 25 units by absolute loading"
+      },
+      "SC2": {
+        "n": 25,
+        "rule": "top 25 units by absolute loading"
+      },
+      "SC3": {
+        "n": 25,
+        "rule": "top 25 units by absolute loading"
+      }
+    }
+  },
+  "decoder": "sklearn LinearSVC in a StandardScaler + OneVsOneClassifier pipeline",
+  "generalization_case": "lrp_strat",
+  "generalization_window_ms": "0-200 context-to-instruction"
+}

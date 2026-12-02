@@ -1,0 +1,25 @@
+region,context_bin,instruction_pref,unit_count
+PL,prep left,go left,17
+PL,defer,go left,108
+PL,prep right,go left,29
+PL,n.s.,go left,101
+PL,prep left,go right,6
+PL,defer,go right,41
+PL,prep right,go right,23
+PL,n.s.,go right,58
+PL,prep left,n.s.,14
+PL,defer,n.s.,54
+PL,prep right,n.s.,15
+PL,n.s.,n.s.,163
+MD,prep left,go left,4
+MD,defer,go left,73
+MD,prep right,go left,34
+MD,n.s.,go left,76
+MD,prep left,go right,1
+MD,defer,go right,28
+MD,prep right,go right,20
+MD,n.s.,go right,46
+MD,prep left,n.s.,5
+MD,defer,n.s.,40
+MD,prep right,n.s.,14
+MD,n.s.,n.s.,79

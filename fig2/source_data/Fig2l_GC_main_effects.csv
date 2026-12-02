@@ -1,0 +1,5 @@
+direction,main_effect,value_pct
+PL->PL,context (|plan - defer|),1.5428
+PL->PL,instruction (|left - right|),1.2016
+MD->MD,context (|plan - defer|),0.7704
+MD->MD,instruction (|left - right|),1.306

@@ -1,0 +1,15 @@
+epoch,direction,condition,n_pairs,frac_significant_pct,bootstrap_err_low_pct,bootstrap_err_high_pct,chance_band_lo_pct,chance_band_hi_pct,expected_pct
+context,PL->PL,lp,19640,19.0835,0.4711,0.4555,4.6996,5.3055,5.0
+context,PL->PL,d,39280,17.4771,0.3198,0.3192,4.7862,5.2164,5.0
+context,PL->PL,rp,19640,17.6782,0.4454,0.4507,4.6996,5.3055,5.0
+context,MD->MD,lp,13630,14.0646,0.4857,0.4832,4.6368,5.3705,5.0
+context,MD->MD,d,27260,14.5891,0.3512,0.3642,4.7432,5.2605,5.0
+context,MD->MD,rp,13630,15.752,0.5163,0.5039,4.6368,5.3705,5.0
+instruction,PL->PL,lp,19640,18.1925,0.4502,0.4462,4.6996,5.3055,5.0
+instruction,PL->PL,ld,19640,16.3747,0.4144,0.4308,4.6996,5.3055,5.0
+instruction,PL->PL,rd,19640,15.4481,0.4159,0.4293,4.6996,5.3055,5.0
+instruction,PL->PL,rp,19640,16.7159,0.446,0.44,4.6996,5.3055,5.0
+instruction,MD->MD,lp,13630,14.5048,0.4874,0.503,4.6368,5.3705,5.0
+instruction,MD->MD,ld,13630,13.6537,0.4845,0.4913,4.6368,5.3705,5.0
+instruction,MD->MD,rd,13630,15.0404,0.5048,0.5076,4.6368,5.3705,5.0
+instruction,MD->MD,rp,13630,15.73,0.5076,0.5126,4.6368,5.3705,5.0
